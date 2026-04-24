@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables — never commit
+.env
+.env.local
+.env*.local
+
+# Runtime data — campaigns, trades, market snapshots
+data/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.claude/
